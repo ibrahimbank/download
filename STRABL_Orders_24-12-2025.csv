@@ -1,0 +1,21 @@
+Order No,Payment Link ID/Sub ID,Date & Time,Store,Customer Name,Status,Order Value,Payment Method,PG Fees,PG Payout,STRABL Fees,Payout Amount,Payout Amount (AED),Settlement Status,Refund Id,Refund Amount,Refund Date,Refund Status,Processor,Order Type
+SOR-X8BAIR,SUB-Z8YHHQ,24-12-2025 - 01:00 AM,Talla Store,Moiz 280825,Completed,AED 10.00,Visa 4242,AED 0.31,AED 9.69,AED 15.01,AED -5.32,AED -5.32,Pending,,,,Not Refunded,Stripe,Buy Now
+SOR-TNQOWW,SUB-CNCHH4,24-12-2025 - 01:00 AM,Talla Store,Moiz 280825,Completed,AED 10.00,Visa 4242,AED 0.31,AED 9.69,AED 15.01,AED -5.32,AED -5.32,Pending,,,,Not Refunded,Stripe,Buy Now
+SOR-RISSZD,,23-12-2025 - 06:34 PM,Talla Store,AHmad Raza,Completed,"AED 1,055.39",Mastercard 0008,AED 32.29,"AED 1,023.10",AED 42.07,AED 981.03,AED 981.03,Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-HLN2WU,,23-12-2025 - 05:17 PM,Talla Store,AHmad Raza,Completed,"AED 1,055.39",Mastercard 0008,AED 32.29,"AED 1,023.10",AED 42.07,AED 981.03,AED 981.03,Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-E2NBCG,,23-12-2025 - 04:59 PM,Talla Store,Moiz 191225,Completed,"AED 3,417.89",Mastercard 0008,AED 104.59,"AED 3,313.30",AED 111.53,"AED 3,201.78","AED 3,201.78",Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-GSZRSM,,23-12-2025 - 04:28 PM,Talla Store,Moiz 191225,Completed,"AED 3,417.89",Mastercard 0008,AED 104.59,"AED 3,313.30",AED 111.53,"AED 3,201.78","AED 3,201.78",Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-NC6DT1,,23-12-2025 - 04:20 PM,Talla Store,AHmad Raza,Completed,"AED 1,764.14",Mastercard 0008,AED 53.98,"AED 1,710.16",AED 62.90,"AED 1,647.25","AED 1,647.25",Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-SKWEJ0,,23-12-2025 - 03:54 PM,Talla Store,Moiz 191225,Completed,"AED 1,055.39",Mastercard 0008,AED 32.29,"AED 1,023.10",AED 42.07,AED 981.03,AED 981.03,Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-22ELTY,,23-12-2025 - 03:45 PM,Talla Store,Moiz 191225,Completed,AED 950.39,Mastercard 0008,AED 29.08,AED 921.31,AED 38.98,AED 882.33,AED 882.33,Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-ZOBGM2,,23-12-2025 - 03:32 PM,Talla Store,Moiz 191225,Completed,"AED 5,113.59",,,"AED 5,113.59",,,,Pending,,,,Not Refunded,,Buy Now
+SOR-5TMF6I,,23-12-2025 - 02:20 PM,Talla Store,Moiz 191225,In Payment,"AED 5,743.59",,,"AED 5,743.59",,,,Pending,,,,Not Refunded,,Zero Pay
+SOR-RGU5FL,,23-12-2025 - 01:41 PM,Talla Store,Moiz 191225,Payment Failed,"AED 3,417.89",Mastercard 0008,,"AED 3,417.89",,,,Pending,,,,Not Refunded,Paymob,Zero Pay
+SOR-NIWFN0,,23-12-2025 - 01:29 PM,Talla Store,Moiz 191225,Completed,AED 950.39,Mastercard 0008,AED 27.99,AED 922.40,AED 34.03,AED 888.37,AED 888.37,Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-AKW8IO,,23-12-2025 - 01:23 PM,Talla Store,Moiz 191225,Completed,"AED 7,633.59",Mastercard 0008,AED 217.47,"AED 7,416.12",AED 245.55,"AED 7,170.57","AED 7,170.57",Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-86YWQC,,23-12-2025 - 12:39 PM,Talla Store,AHmad Raza,In Progress,"AED 1,856.01",,,"AED 1,856.01",,,,Pending,,,,Not Refunded,,Zero Pay
+SOR-C8BGT6,,23-12-2025 - 12:31 PM,Talla Store,AHmad Raza,In Payment,"AED 1,856.01",,,"AED 1,856.01",,,,Pending,,,,Not Refunded,,Zero Pay
+SOR-MXXIRN,,23-12-2025 - 11:26 AM,Talla Store,AHmad Raza,Payment Failed,"AED 1,672.26",Mastercard 0008,,"AED 1,672.26",,,,Pending,,,,Not Refunded,Paymob,Zero Pay
+SOR-RC1QNQ,,23-12-2025 - 11:21 AM,Talla Store,AHmad Raza,Completed,"AED 1,580.39",Mastercard 0008,AED 45.85,"AED 1,534.54",AED 53.97,"AED 1,480.57","AED 1,480.57",Pending,,,,Not Refunded,Paymob,Buy Now
+SOR-HIJPS7,SUB-WF66G0,23-12-2025 - 01:00 AM,Talla Store,Moiz 280825,Completed,AED 10.00,Visa 4242,AED 1.33,AED 8.67,AED 4.27,AED 4.40,AED 4.40,Pending,,,,Not Refunded,Stripe,Buy Now
+SOR-RYOUJL,SUB-CPAOH3,23-12-2025 - 01:00 AM,Talla Store,Moiz 280825,Completed,AED 10.00,Visa 4242,AED 1.33,AED 8.67,AED 4.27,AED 4.40,AED 4.40,Pending,,,,Not Refunded,Stripe,Buy Now
